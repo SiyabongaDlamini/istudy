@@ -2,8 +2,9 @@
 dist/
 *.log
 node_modules/
-14158004-uhd_3840_2160_24fps.mp4
-rain.mp4
-snow.mp4
+/14158004-uhd_3840_2160_24fps.mp4
+/rain.mp4
+/snow.mp4
+
 
 
