@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "name": "iStudy — Course & Chapter Study Tracker",
   "short_name": "iStudy",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "description": "Side-panel study tracker with 4-circle chapter mastery, auto-green course rounds, exam %, analytics & local history.",
   "homepage_url": "https://istudyapp.github.io/",
   "icons": {
