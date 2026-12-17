@@ -72,6 +72,12 @@ function validateManifest(dir, label) {
   if (raw.manifest_version !== 3) {
     throw new Error(`${label}: expected manifest_version 3`);
   }
+  if (!raw.name || raw.name.length > 45) {
+    throw new Error(`${label}: manifest name exceeds 45 chars (${raw.name ? raw.name.length : 0})`);
+  }
+  if (!raw.description || raw.description.length > 132) {
+    throw new Error(`${label}: manifest description exceeds 132 chars (${raw.description ? raw.description.length : 0})`);
+  }
   const icons = Object.values(raw.icons || {});
   for (const rel of icons) {
     const full = path.join(dir, rel);

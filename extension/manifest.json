@@ -3,7 +3,7 @@
   "name": "iStudy — Course & Chapter Study Tracker",
   "short_name": "iStudy",
   "version": "1.0.0",
-  "description": "Open-source side-panel study tracker with 4-round colored chapter circles, auto-ticking green course circles, exam %, visual analytics, and local history.",
+  "description": "Side-panel study tracker with 4-circle chapter mastery, auto-green course rounds, exam %, analytics & local history.",
   "homepage_url": "https://istudyapp.github.io/",
   "icons": {
     "16": "icons/icon-16.png",
