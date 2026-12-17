@@ -23,10 +23,10 @@
   ];
 
   const DEFAULT_LINKS = {
-    website: "https://siyabongadlamini.github.io/istudy/",
-    privacy: "https://siyabongadlamini.github.io/istudy/privacy.html",
-    terms: "https://siyabongadlamini.github.io/istudy/terms.html",
-    support: "https://siyabongadlamini.github.io/istudy/support.html",
+    website: "https://istudyapp.github.io/",
+    privacy: "https://istudyapp.github.io/privacy.html",
+    terms: "https://istudyapp.github.io/terms.html",
+    support: "https://istudyapp.github.io/support.html",
     github: "https://github.com/SiyabongaDlamini/istudy",
   };
 

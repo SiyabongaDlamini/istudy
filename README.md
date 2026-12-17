@@ -87,13 +87,14 @@ node scripts/build.mjs              # Outputs dist/chrome, dist/firefox, zips & 
 
 ## GitHub Pages Domain & Store Links
 
-- **Live Website**: `https://siyabongadlamini.github.io/istudy/`
-- **Privacy Policy**: `https://siyabongadlamini.github.io/istudy/privacy.html`
-- **Terms of Use**: `https://siyabongadlamini.github.io/istudy/terms.html`
-- **Support & Install Guide**: `https://siyabongadlamini.github.io/istudy/support.html`
+- **Live Website**: `https://istudyapp.github.io/`
+- **Privacy Policy**: `https://istudyapp.github.io/privacy.html`
+- **Terms of Use**: `https://istudyapp.github.io/terms.html`
+- **Support & Install Guide**: `https://istudyapp.github.io/support.html`
 - **GitHub Repository**: `https://github.com/SiyabongaDlamini/istudy`
+- **GitHub Pages Repository**: `https://github.com/istudyapp/istudyapp.github.io`
 
-In GitHub → **Settings → Pages**, set Source to **GitHub Actions** — the included `.github/workflows/pages.yml` automatically deploys `docs/` on every push to `main`. Submit `dist/istudy-chromium.zip` to the Chrome Web Store / Edge Add-ons and `dist/istudy-firefox.zip` to Firefox Add-ons using the Privacy Policy URL above.
+Submit `dist/istudy-chromium.zip` to the Chrome Web Store / Edge Add-ons and `dist/istudy-firefox.zip` to Firefox Add-ons using `https://istudyapp.github.io/privacy.html` as the Privacy Policy URL.
 
 ---
 
